@@ -1,0 +1,1 @@
+http://faq.hostway.co.kr/index.php?mid=Linux_ETC&page=15&document_srl=1458
